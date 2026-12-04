@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040812"/>
+      <stop offset="55%" stop-color="#081226"/>
+      <stop offset="100%" stop-color="#050914"/>
+    </linearGradient>
+    <linearGradient id="cyanBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(0,240,255,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="190" cy="110" r="240" fill="rgba(0,240,255,0.08)"/>
+  <circle cx="1020" cy="520" r="260" fill="rgba(124,58,237,0.10)"/>
+
+  <!-- Header HUD -->
+  <rect x="48" y="38" width="1104" height="74" rx="14" fill="rgba(10,19,38,0.86)" stroke="rgba(0,240,255,0.28)"/>
+  <polygon points="88,55 106,65 106,85 88,95 70,85 70,65" fill="none" stroke="#00f0ff" stroke-width="2.4"/>
+  <circle cx="88" cy="75" r="5" fill="#00f0ff"/>
+  <text x="124" y="71" fill="#e6f4ff" font-family="Orbitron, monospace, sans-serif" font-size="22" font-weight="700">NEXUS // ORBITAL TELEMETRY HUD</text>
+  <text x="124" y="92" fill="#8ba3c7" font-family="monospace" font-size="12" letter-spacing="2">FUTURISTIC SCI-FI THEME FOR CF-SERVER-MONITOR</text>
+  <rect x="975" y="57" width="152" height="36" rx="18" fill="rgba(16,245,160,0.13)" stroke="rgba(16,245,160,0.45)"/>
+  <circle cx="998" cy="75" r="5" fill="#10f5a0"/>
+  <text x="1014" y="80" fill="#10f5a0" font-family="monospace" font-size="13" font-weight="700">LIVE WS SYNC</text>
+
+  <!-- Summary Strip -->
+  <g transform="translate(48, 132)">
+    <rect width="260" height="92" rx="12" fill="rgba(10,19,38,0.84)" stroke="rgba(148,163,184,0.18)"/>
+    <text x="20" y="28" fill="#8ba3c7" font-family="monospace" font-size="12">TOTAL NODES</text>
+    <text x="20" y="66" fill="#e6f4ff" font-family="monospace" font-size="34" font-weight="700">12</text>
+    <rect x="20" y="78" width="220" height="3" fill="#00f0ff"/>
+
+    <rect x="281" width="260" height="92" rx="12" fill="rgba(10,19,38,0.84)" stroke="rgba(148,163,184,0.18)"/>
+    <text x="301" y="28" fill="#8ba3c7" font-family="monospace" font-size="12">ONLINE MATRIX</text>
+    <text x="301" y="66" fill="#10f5a0" font-family="monospace" font-size="34" font-weight="700">11</text>
+    <rect x="301" y="78" width="220" height="3" fill="#10f5a0"/>
+
+    <rect x="562" width="260" height="92" rx="12" fill="rgba(10,19,38,0.84)" stroke="rgba(148,163,184,0.18)"/>
+    <text x="582" y="28" fill="#8ba3c7" font-family="monospace" font-size="12">OFFLINE ALERT</text>
+    <text x="582" y="66" fill="#ff3366" font-family="monospace" font-size="34" font-weight="700">1</text>
+    <rect x="582" y="78" width="220" height="3" fill="#ff3366"/>
+
+    <rect x="843" width="261" height="92" rx="12" fill="rgba(10,19,38,0.84)" stroke="rgba(148,163,184,0.18)"/>
+    <text x="863" y="28" fill="#8ba3c7" font-family="monospace" font-size="12">FLEET THROUGHPUT</text>
+    <text x="863" y="58" fill="#10f5a0" font-family="monospace" font-size="17" font-weight="700">▼ 428.5 MB/s</text>
+    <text x="863" y="80" fill="#00f0ff" font-family="monospace" font-size="17" font-weight="700">▲ 312.0 MB/s</text>
+  </g>
+
+  <!-- 3 Server Cards Preview -->
+  <g transform="translate(48, 248)">
+    <!-- Card 1 -->
+    <rect width="352" height="334" rx="14" fill="rgba(10,19,38,0.88)" stroke="rgba(0,240,255,0.32)"/>
+    <text x="22" y="36" fill="#e6f4ff" font-family="sans-serif" font-size="18" font-weight="700">HKG-CN2-GIA-Core</text>
+    <text x="22" y="56" fill="#8ba3c7" font-family="monospace" font-size="12">Debian 12 · 8C · V4/V6</text>
+    <rect x="268" y="20" width="64" height="24" rx="12" fill="rgba(16,245,160,0.15)" stroke="#10f5a0"/>
+    <text x="284" y="36" fill="#10f5a0" font-family="monospace" font-size="11" font-weight="700">ONLINE</text>
+
+    <text x="22" y="96" fill="#8ba3c7" font-family="monospace" font-size="12">CPU LOAD</text>
+    <text x="292" y="96" fill="#e6f4ff" font-family="monospace" font-size="12">34.6%</text>
+    <rect x="22" y="105" width="308" height="8" rx="4" fill="rgba(148,163,184,0.16)"/>
+    <rect x="22" y="105" width="110" height="8" rx="4" fill="#00f0ff"/>
+
+    <text x="22" y="140" fill="#8ba3c7" font-family="monospace" font-size="12">MEMORY</text>
+    <text x="292" y="140" fill="#e6f4ff" font-family="monospace" font-size="12">57.5%</text>
+    <rect x="22" y="149" width="308" height="8" rx="4" fill="rgba(148,163,184,0.16)"/>
+    <rect x="22" y="149" width="177" height="8" rx="4" fill="#00f0ff"/>
+
+    <text x="22" y="184" fill="#8ba3c7" font-family="monospace" font-size="12">STORAGE</text>
+    <text x="292" y="184" fill="#e6f4ff" font-family="monospace" font-size="12">43.2%</text>
+    <rect x="22" y="193" width="308" height="8" rx="4" fill="rgba(148,163,184,0.16)"/>
+    <rect x="22" y="193" width="133" height="8" rx="4" fill="#00f0ff"/>
+
+    <rect x="22" y="222" width="308" height="86" rx="9" fill="rgba(14,25,48,0.75)" stroke="rgba(148,163,184,0.14)"/>
+    <text x="34" y="242" fill="#00f0ff" font-family="monospace" font-size="11">CT 14ms · CU 26ms · CM 19ms · BGP 8ms</text>
+    <polyline points="34,290 78,284 122,288 166,279 210,285 254,276 316,282" fill="none" stroke="#00f0ff" stroke-width="2"/>
+    <polyline points="34,296 78,292 122,294 166,288 210,291 254,286 316,290" fill="none" stroke="#a855f7" stroke-width="2"/>
+
+    <!-- Card 2 (Orbital Rings) -->
+    <g transform="translate(376, 0)">
+      <rect width="352" height="334" rx="14" fill="rgba(10,19,38,0.88)" stroke="rgba(168,85,247,0.36)"/>
+      <text x="22" y="36" fill="#e6f4ff" font-family="sans-serif" font-size="18" font-weight="700">TYO-Quantum-H100</text>
+      <text x="22" y="56" fill="#8ba3c7" font-family="monospace" font-size="12">Ubuntu 24.04 · 2x H100 GPU</text>
+      <circle cx="72" cy="145" r="36" fill="none" stroke="rgba(148,163,184,0.16)" stroke-width="7"/>
+      <circle cx="72" cy="145" r="36" fill="none" stroke="#ffb020" stroke-width="7" stroke-dasharray="168 226" transform="rotate(-90 72 145)"/>
+      <text x="55" y="150" fill="#e6f4ff" font-family="monospace" font-size="15" font-weight="700">74%</text>
+
+      <circle cx="176" cy="145" r="36" fill="none" stroke="rgba(148,163,184,0.16)" stroke-width="7"/>
+      <circle cx="176" cy="145" r="36" fill="none" stroke="#ffb020" stroke-width="7" stroke-dasharray="170 226" transform="rotate(-90 176 145)"/>
+      <text x="159" y="150" fill="#e6f4ff" font-family="monospace" font-size="15" font-weight="700">75%</text>
+
+      <circle cx="280" cy="145" r="36" fill="none" stroke="rgba(148,163,184,0.16)" stroke-width="7"/>
+      <circle cx="280" cy="145" r="36" fill="none" stroke="#00f0ff" stroke-width="7" stroke-dasharray="152 226" transform="rotate(-90 280 145)"/>
+      <text x="263" y="150" fill="#e6f4ff" font-family="monospace" font-size="15" font-weight="700">68%</text>
+
+      <rect x="22" y="212" width="308" height="96" rx="9" fill="rgba(14,25,48,0.75)" stroke="rgba(148,163,184,0.14)"/>
+      <text x="34" y="236" fill="#10f5a0" font-family="monospace" font-size="12">GPU #0 NVIDIA H100 80GB: 86.4%</text>
+      <rect x="34" y="246" width="284" height="6" rx="3" fill="#10f5a0"/>
+      <text x="34" y="274" fill="#00f0ff" font-family="monospace" font-size="12">GPU #1 NVIDIA H100 80GB: 79.1%</text>
+      <rect x="34" y="284" width="260" height="6" rx="3" fill="#00f0ff"/>
+    </g>
+
+    <!-- Card 3 (Deep Telemetry Curves) -->
+    <g transform="translate(752, 0)">
+      <rect width="352" height="334" rx="14" fill="rgba(10,19,38,0.88)" stroke="rgba(16,245,160,0.32)"/>
+      <text x="22" y="36" fill="#e6f4ff" font-family="sans-serif" font-size="18" font-weight="700">SGP-Equinix-SG1</text>
+      <text x="22" y="56" fill="#8ba3c7" font-family="monospace" font-size="12">Holo Armor · Orbital Ring · Matrix</text>
+      <rect x="22" y="82" width="308" height="226" rx="10" fill="rgba(14,25,48,0.75)" stroke="rgba(148,163,184,0.14)"/>
+      <text x="36" y="108" fill="#00f0ff" font-family="monospace" font-size="12">MULTI-DIMENSIONAL TELEMETRY</text>
+      <polyline points="36,268 78,242 120,250 162,208 204,222 246,184 288,195 316,168" fill="none" stroke="url(#cyanBar)" stroke-width="3"/>
+      <polyline points="36,282 78,274 120,278 162,260 204,266 246,248 288,254 316,240" fill="none" stroke="#10f5a0" stroke-width="2.2"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.local
+scripts/dev-mock-worker.js
+scripts/verify-compliance.js
